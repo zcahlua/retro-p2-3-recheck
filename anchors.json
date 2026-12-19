@@ -1,0 +1,35 @@
+{
+  "commit": "b12e97391c378e46e79e617d80017e95b21bba65",
+  "p1_runs": {
+    "parity": "parity-e83d79b9af819939-001",
+    "prepare": "prepare-0709e83f15fda2a2-001",
+    "valid": "valid-8563b3c323ad456b-001"
+  },
+  "p1_valid_manifest": "99a442db0318fc9f90bd24a79e7141766cefb9c59c8aa0b8c5f313e7267f3588",
+  "p1_valid_summary": "0c1f68ff1b44b712c0767efbbc4163ec50fa6c7114258769dab3b58f303b8598",
+  "p2_analysis": "eaf6489cca414ffa07c913f55aeabf6aea26bf9d00507b41262beb190168460d",
+  "p2_result_index": "7440c950634c6c5140dd6b72431f400d2e06d4f0c72eedecb9be30c4052767c6",
+  "p2_run": "20261219T124108Z",
+  "p3_code": "1ccca5bdb11da6448400b30be7a67df3fe9cf64baf9e9679702673da3ce78860",
+  "p3_index": "820c6934ef9960fc80206d34806f586e008566ee79b105be6f176959ca819ee8",
+  "p3_rule": "17753ef055ccb03cdc327213f060213c55dadfe2af83c430ee660f87cb768fdc",
+  "p3_run": "p3_f1c21d9783336359a4c21aaa",
+  "protocol_sha256": "935a08f4420be2098cf201b8db0bda78b5337b297b6bda579d18f1f67d125d27",
+  "rdkit": "2025.03.6",
+  "required_sources": {
+    "utils/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "utils/chem.py": "b5b5d5e3acf13e40bb5f35a5320fe8fe34c18e237efb8c25b6a0905a0137724a",
+    "utils/collate_fn.py": "141c0cce2a7c80fceda44036ec971ce54879e196207e1d888726dc6fb6ef2696",
+    "utils/generate_edits.py": "15a25e2791825a79c5c8a9213ccc62b989dae8cb57c9b6f60dfbeea2f135b6ed",
+    "utils/mol_features.py": "672835415070438a04e74ecd0511e33c41b42c747a936096d7733fbee1d5036f",
+    "utils/reaction_actions.py": "af0bf6d3636ee558ce744a4ea82af75800730558b3b4c5aabc7827f16ba3a319",
+    "utils/rxn_graphs.py": "39694cfb93c718045d3817b7207c96bd34149129208d51c23dcd8667d1704ba9"
+  },
+  "scope_sha256": "659aba5c5a842d483a8ef99a3383209b520de9af8975afe6b5611c0380a793bd",
+  "source_csv": {
+    "canonicalized_train.csv": "7ccf0b70e4c4edc78497282fdc6c17e5b8605529c13debfe3ce65c004c124458",
+    "canonicalized_valid.csv": "5a4c2b9f57dc16f8a62f2a0f464f1f622d8ee55a4b1343d748977b1720a63f3d",
+    "raw_train.csv": "96dd3f57546d8e12b477102a617baa090517c2c05210f2cdf00d0fca9e74508b",
+    "raw_valid.csv": "f054f2db0e61b5a664829e433871ef916a143cc3a9a7cbe78f130baf47fa83de"
+  }
+}

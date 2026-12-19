@@ -1,0 +1,129 @@
+{
+  "members": {
+    "AUDIT_PLAN.md": "203cbf95e0ad6f0b80d24d69f61cc1277727a351d11e4a292393992e2d6615d1",
+    "CHEMISTRY.md": "0024670df857a7629539d687ad0a727c2447537fc47f432c809cff1078556e1d",
+    "NUMERICAL.md": "5189c1ad06fb7229818177418050dd82c66b8dcfe08e00271bc4ca874e8156e6",
+    "P2_AUDIT.md": "182e30099123d6b5eba0839f3dddd826f5cad02610277e5cb072c96a1f15be5a",
+    "README.md": "abec3d0253f3cd5540da3b2779097bc7163d250b86e98d0725792dab332663a3",
+    "SYMBOLS.md": "56c4d9724fd17ba66651e29bcf9f419b6d8f4cd6ec16913401afa548dd527ef1",
+    "anchors.json": "3985af065b875b0e3dc05571ec1cc2cc0fc73c81c3ba8f8fed902b65a7e35ac3",
+    "audit/__init__.py": "b5b10d2035454a8e0958f7097574a79e66b609f892b08eda7a3b35a2376372d6",
+    "audit/artifacts.py": "31baab893a46e76f38f8b49b9b66ca5b0163c7d1d1e686c999c559f40db850c5",
+    "audit/chemistry.py": "f3dca2b406a62fc81bdbb5cecb441f47c2b6deb4a556f7572aff3d98f894f7ae",
+    "audit/compare.py": "50928b935959cc8fbaeedf4f24dcb0f428a192c2b8b2e8994a607c41bd317ca0",
+    "audit/first_error.py": "670a0cf8ca7193c9776550a5c0d5b1a3c57f97e043f44862bcc605f4b1bfe256",
+    "audit/guard.py": "5e92c5787dac5b8bcd3ed716ad0e2cd91f0fc8af5533eb2170c8b68011c4e935",
+    "audit/numerical.py": "5afbe93ff493cb68d9d38510cc48c8f53af40383701dc5d17e567e9138bf50ec",
+    "audit/output.py": "bdb0f4929d50f7fe4bea49feb1ff32506abde35f470b2e16459ceb3bfcf2ccfe",
+    "audit/p2summary.py": "98aa91dba59110c1dc8ab2680750672065d68cdab4e148a673ac10035e9b7453",
+    "audit/policy.py": "b81c9664cafbad9a0353376d12ed788ddca2efb49268641c56cec0339e7a7259",
+    "audit/sources.py": "941460310c480940802a67a8ad4fa3af92ab63e1c536f966ed4091956d8bd9e0",
+    "audit/structure.py": "3c9c736070b08b6bb87ade5f5b1514f30d9913cb7a06f12ad14d5cfbd220d229",
+    "audit/summary.py": "5c75c35597013bb5908d091f5d7691741cce153cbbfbf2c4bb89ef5f2cabf462",
+    "audit/symbols.py": "967e0ad06b7cae87cf71b3b4885370c3496d03ebd757ef8dabd8d569ef88ad62",
+    "audit/workflow.py": "f142d5b45bd126af77eaf421a499f29e14b4ddcd21561771d761e755bddb1a6a",
+    "audit_entry.py": "7e2937967f4f2abe6a03af5de474b8b5b06ee8ddcbc0610cc4456fc411816767",
+    "run_audit.sh": "e52638292aec7cd107a9116144caf13447ecbcb280f783920428bcdb9ee75010",
+    "tests/test_artifacts_audit.py": "67894e627a5762535ac7431f796980c5b86c9cf1b59602eca30bc512b117d8ae",
+    "tests/test_chemistry.py": "4c7453578af6436d995455a7c9b069a4855a2b9fd8cba2a0538f002b8858660b",
+    "tests/test_compare.py": "25689c46f9ac08995e95bbf0174c2cddcb2495075ccf0107443c5938ea79465e",
+    "tests/test_first_error.py": "d003cf2eff02456098f2541c1553d247f56f4908aeb9aa204ea33ba033aece3f",
+    "tests/test_guard.py": "fef875110fb7b4690064a2484ab39d5879e3ad00c102dc26a577124e67ca24ad",
+    "tests/test_integration.py": "80c9bde69493a4017b8b4f59c2e27db58b671ca621dc4173a111891a1e6c40c6",
+    "tests/test_numerical.py": "6453519da54a98e23c76469e5b86363d58a39f524e28439d2bf5239e2ef54da7",
+    "tests/test_output.py": "a5440e25526f21b52e7f4e485528cdc9f9529b460b864cdb8ef4ef306984b96b",
+    "tests/test_p2summary.py": "e1c6a62cf3a5956d85873e014092b8f14df0f850b9f9d32350e06182fd831b29",
+    "tests/test_policy.py": "6da10d2225f11043b1322ea39902a648e8a295d3f2256f12674d1448ac1dc737",
+    "tests/test_sources.py": "e5804d41feea5cc97d8b4676e7422efd0bf10ee167db39603469b63c1b64b793",
+    "tests/test_structure.py": "0b13a5f7095d8b69e2d3bddf4d774c9a37ee9b565022fac1b3bad36d60e3c1a1",
+    "tests/test_summary_audit.py": "a0a5abd1d94ad70fd58282f8937762aac7e347070be29b35cc008e0eed809c89",
+    "tests/test_symbols.py": "114c41a91342a59bff493c15ad262602826526609ea73630b6642c3202911419",
+    "tests/test_workflow.py": "b19c9183f03e0b77deae3c0686560de0860f07dff54d81d6fe4c21c96df9af4f"
+  },
+  "rules": {
+    "audit_version": 1,
+    "comparison_after_reconstruction": true,
+    "comparisons": {
+      "P2_csv_absolute": 1e-09,
+      "P2_csv_relative": 1e-10,
+      "association_absolute": 1e-08,
+      "fp32_tie_atol": 1e-05,
+      "fp32_tie_rtol": 1e-05,
+      "rate_absolute": 1e-12,
+      "similarity_absolute": 1e-12
+    },
+    "dataset": "USPTO-50K",
+    "diagnostic_checkpoint_index": 0,
+    "exploratory_only": [
+      "topology",
+      "atom_only",
+      "bond_only",
+      "endpoint_excluded",
+      "same_initial_and_unchanged_margins",
+      "parse_source_decomposition"
+    ],
+    "gate_min_misses": 30,
+    "gate_min_pp": 1,
+    "gate_min_reactions": 100,
+    "gate_priority": [
+      "strict",
+      "proxy"
+    ],
+    "gate_split": "valid",
+    "next_stage": false,
+    "nominal_statistics": {
+      "association": {
+        "controls": [
+          "heavy_atoms",
+          "rings",
+          "n_edits",
+          "first_bond_step",
+          "train_similarity"
+        ],
+        "fingerprint": {
+          "fpSize": 2048,
+          "includeChirality": true,
+          "radius": 2
+        },
+        "fingerprint_batch": 256,
+        "fold_prefix": "P3:product:v1:",
+        "folds": 5,
+        "max_iterations": 100,
+        "newton_tolerance": 1e-08,
+        "population": "replayable valid with bond edits, known membership per group",
+        "response": "first_error == bond_site",
+        "ridge_lambda": 1.0,
+        "sparse_below": 10
+      },
+      "bootstrap": {
+        "batch": 32,
+        "frequent_empty_fraction": 0.01,
+        "oof_fits": "fixed",
+        "percentiles": [
+          2.5,
+          97.5
+        ],
+        "rare_clusters_below": 10,
+        "replicates": 10000,
+        "seed": 0,
+        "unit": "product_cluster"
+      }
+    },
+    "reference": "Graph2Edits Bpub",
+    "rows_per_block": 64,
+    "stage": "P3_Audit",
+    "statuses": [
+      "MATCH",
+      "EVIDENCE_DIFF",
+      "REVIEW"
+    ],
+    "targets": {
+      "train": 39985,
+      "valid": 4998
+    },
+    "test_access": false,
+    "train_model": false,
+    "train_prediction": false,
+    "unknown": "1 if any confirmed, else ? if any ambiguous, else 0"
+  }
+}
